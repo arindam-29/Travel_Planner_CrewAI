@@ -18,7 +18,7 @@ To experience the VoyAIger app:
 - **Configure Environment**: Set up the environment variables for [Browseless](https://www.browserless.io/), [Serper](https://serper.dev/), and [OpenAI](https://openai.com/). Use the `secrets.example` as a guide to add your keys then move that file (`secrets.toml`) to `.streamlit/secrets.toml`.
 
 - **Install Dependencies**: Execute `pip install -r requirements.txt` in your terminal.
-- **Launch the CLI Mode**: Run `python cli_app.py -o "Bangalore, India" -d "Krabi, Thailand" -s 2025-10-20 -e 2025-10-31 -i "2 adults who love eating, site seeing, and exploring culture."` to start the CLI Mode.
+- **Launch the CLI Mode**: Run `python cli_app.py -o "Boston, MA" -d "New York, NY" -s 2025-10-20 -e 2025-10-31 -i "2 adults who love eating, site seeing, and exploring culture."` to start the CLI Mode.
 - **Launch the FASTAPI**: Run `uvicorn api_app:app --reload` to start the FASTAPI server.
 - **Launch the Streamlit App**: Run `streamlit run streamlit_app.py` to start the Streamlit interface.
 
